@@ -8,4 +8,4 @@ rdflib==7.6.0
 Requests==2.34.2
 uvicorn==0.54.0
 pytest==9.1.1
-openai==2.46.0
+openai==3.76.1
